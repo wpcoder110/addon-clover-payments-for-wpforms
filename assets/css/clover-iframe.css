@@ -1,0 +1,122 @@
+/**
+ * Clover iFrame Payment Styles
+ * Container styling (NOT passed to iframes - those are styled via JS)
+ */
+
+.clover-iframe-container {
+    margin: 15px 0;
+}
+
+.clover-field-row {
+    margin-bottom: 15px!important;
+}
+
+.clover-field-row label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+/* CRITICAL: Container must have fixed height for iframe */
+.clover-card-field {
+    height: 45px !important;
+    min-height: 45px !important;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+    overflow: visible !important;
+}
+
+.clover-card-field:focus-within {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+.clover-field-row-split {
+    display: flex;
+    gap: 15px;
+}
+
+.clover-field-half {
+    flex: 1;
+}
+
+.wpforms-field-clover-credit-card .clover-payment-notice {
+    padding: 15px;
+    background: #f0f8ff;
+    border-left: 4px solid #0073aa;
+    margin: 10px 0;
+}
+
+.wpforms-field-clover-credit-card .clover-payment-notice p {
+    margin: 0;
+}
+
+/* Force iframe to fit container - DO NOT use position absolute */
+.clover-card-field iframe {
+    width: 100% !important;
+    height: 45px !important;
+    max-height: 45px !important;
+    border: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    vertical-align: top !important;
+}
+
+/* Remove any default WPForms field styling */
+.wpforms-field-clover-credit-card {
+    margin-bottom: 20px;
+}
+
+.wpforms-field-clover-credit-card input[type="hidden"] {
+    display: none !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .clover-field-row-split {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .clover-field-half {
+        width: 100%;
+    }
+}
+
+/* Add visible borders and better styling */
+.clover-card-field {
+    height: 50px !important;
+    min-height: 50px !important;
+    border: 2px solid #ddd !important;
+    border-radius: 6px !important;
+    background: #fff !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    transition: border-color 0.3s ease;
+}
+
+.clover-card-field:hover {
+    border-color: #999 !important;
+}
+
+.clover-card-field:focus-within {
+    border-color: #0073aa !important;
+    box-shadow: 0 0 0 1px #0073aa !important;
+}
+
+.clover-card-field iframe {
+    width: 100% !important;
+    height: 50px !important;
+    max-height: 50px !important;
+    border: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    vertical-align: top !important;
+}
+
+

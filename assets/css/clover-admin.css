@@ -1,0 +1,79 @@
+/**
+ * Clover Admin Settings Styles
+ */
+
+/* Section headings */
+#wpforms-setting-row-clover-hosted-heading h5,
+#wpforms-setting-row-clover-iframe-heading h5,
+#wpforms-setting-row-clover-merchant-heading h5 {
+    margin: 20px 0 10px 0;
+    padding: 10px 0;
+    border-bottom: 2px solid #0073aa;
+    color: #0073aa;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* First heading - merchant IDs */
+#wpforms-setting-row-clover-merchant-heading h5 {
+    border-bottom-color: #2c3338;
+    color: #2c3338;
+}
+
+/* Hosted checkout heading */
+#wpforms-setting-row-clover-hosted-heading h5 {
+    border-bottom-color: #00a32a;
+    color: #00a32a;
+}
+
+/* iFrame heading */
+#wpforms-setting-row-clover-iframe-heading h5 {
+    border-bottom-color: #cc1818;
+    color: #cc1818;
+}
+
+/* Key field descriptions */
+#wpforms-setting-row-clover-live-api-key .wpforms-setting-desc,
+#wpforms-setting-row-clover-test-api-key .wpforms-setting-desc,
+#wpforms-setting-row-clover-live-public-key .wpforms-setting-desc,
+#wpforms-setting-row-clover-live-private-key .wpforms-setting-desc,
+#wpforms-setting-row-clover-test-public-key .wpforms-setting-desc,
+#wpforms-setting-row-clover-test-private-key .wpforms-setting-desc {
+    font-style: italic;
+    color: #646970;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Highlight pakms token fields */
+#wpforms-setting-row-clover-live-public-key .wpforms-setting-desc,
+#wpforms-setting-row-clover-test-public-key .wpforms-setting-desc {
+    color: #cc1818;
+    font-weight: 600;
+}
+
+/* Add some spacing */
+#wpforms-setting-row-clover-hosted-heading,
+#wpforms-setting-row-clover-iframe-heading,
+#wpforms-setting-row-clover-merchant-heading {
+    margin-top: 25px !important;
+}
+
+/* Mode selection styling */
+#wpforms-setting-row-clover-mode {
+    background: #f0f6fc;
+    padding: 15px;
+    border-left: 4px solid #0073aa;
+    margin: 15px 0 !important;
+}
+
+#wpforms-setting-row-clover-mode label {
+    font-weight: 600;
+}
+
+/* Transition for smooth show/hide */
+.wpforms-setting-row {
+    transition: all 0.3s ease;
+}
